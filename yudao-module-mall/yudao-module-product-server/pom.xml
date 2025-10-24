@@ -111,6 +111,10 @@
                         </goals>
                     </execution>
                 </executions>
+                <!-- 注意！！！重点是下面 3 行！！！ -->
+                <configuration>
+                    <skip>true</skip>
+                </configuration>
             </plugin>
         </plugins>
     </build>
